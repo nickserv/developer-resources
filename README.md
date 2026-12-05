@@ -61,6 +61,7 @@ Style Guide | [Code Conventions for the Java Programming Language](http://www.or
 Topic | Resource
 ---|---
 Documentation | [JavaScript on Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+JSON numeric precision | [Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers)
 Style Guide | [Douglas Crockford's Code Conventions for the JavaScript Programming Language](http://javascript.crockford.com/code.html)
 Style Guide | [GitHub JavaScript Coding Style](https://github.com/styleguide/javascript)
 
